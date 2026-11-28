@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Image Tracker",
+  "version": "1.0.0",
+  "description": "Track your estimated ChatGPT image generation usage.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Image Tracker"
+  }
+}

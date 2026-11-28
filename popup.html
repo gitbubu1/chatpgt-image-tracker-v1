@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Tracker</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="tracker">
+    <header>
+      <div class="logo">✦</div>
+      <div>
+        <h1>Image Tracker</h1>
+        <p>ChatGPT usage tracker</p>
+      </div>
+    </header>
+
+    <section class="usage">
+      <div class="usage-heading">
+        <span>Images used</span>
+        <span id="usageText">0 / 20</span>
+      </div>
+
+      <div class="progress-track">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <div class="stats">
+        <div>
+          <span class="number" id="usedCount">0</span>
+          <span class="label">Used</span>
+        </div>
+
+        <div>
+          <span class="number" id="remainingCount">20</span>
+          <span class="label">Remaining</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button id="addBtn" class="primary">+ Add Image</button>
+      <button id="removeBtn" class="secondary">− Undo</button>
+    </section>
+
+    <section class="settings">
+      <label for="quotaInput">Estimated quota</label>
+      <div class="quota-control">
+        <input type="number" id="quotaInput" min="1" value="20" />
+        <button id="saveQuotaBtn">Save</button>
+      </div>
+    </section>
+
+    <button id="resetBtn" class="reset">Reset usage</button>
+
+    <footer>
+      <p>Manual estimate · Not official ChatGPT quota data</p>
+    </footer>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
